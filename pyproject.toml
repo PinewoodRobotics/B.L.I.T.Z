@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=84.1.0", "wheel>=0.46.2"]
+requires = ["setuptools>=84.2.1", "wheel>=0.48.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -13,7 +13,7 @@ authors = [
 ]
 requires-python = ">=3.8"
 dependencies = [
-    "protobuf>=7.36.2,<7.37",
+    "protobuf>=7.37.0,<7.37.1",
     "autobahn-client>=0.1.4",
     "zeroconf>=0.154.1",
     "asyncio>=4.0.0",

@@ -1,4 +1,4 @@
-protobuf>=7.36.2,<7.37
+protobuf>=7.37.0,<7.37.1
 autobahn-client>=0.1.4
 zeroconf>=0.154.1
 asyncio>=4.0.0

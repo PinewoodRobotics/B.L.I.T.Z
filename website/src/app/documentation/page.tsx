@@ -254,10 +254,13 @@ export default function DocumentationPage() {
             id="quickstart"
             className="scroll-mt-24 border-b border-[#222] py-20 max-sm:py-14"
           >
-            <SectionHeading eyebrow="01 · Quickstart" title="Choose what to install">
+            <SectionHeading
+              eyebrow="01 · Quickstart"
+              title="Choose what to install"
+            >
               Run the same installer on each machine. Choose Coprocessor for a
-              fleet target, or Development computer from your
-              project directory for the deployment backend.
+              fleet target, or Development computer from your project directory
+              for the deployment backend.
             </SectionHeading>
 
             <CodeBlock label="BLITZ installer">{installer}</CodeBlock>
@@ -271,7 +274,8 @@ export default function DocumentationPage() {
                 Choose Development computer from any project directory to
                 install the Python deployment backend. The version stamp in
                 <code className="font-mono text-[#c9c9c9]">
-                  {" "}deployment/.blitz-build-version
+                  {" "}
+                  deployment/.blitz-build-version
                 </code>{" "}
                 identifies its location.
               </p>
@@ -283,9 +287,9 @@ export default function DocumentationPage() {
                 Using WPILib?
               </h3>
               <p className="mt-2 text-sm leading-6 text-[#868686]">
-                Choose Development computer, then select WPILib integration
-                from your Java WPILib project. It adds the Python deployment
-                layer and a Gradle{" "}
+                Choose Development computer, then select WPILib integration from
+                your Java WPILib project. It adds the Python deployment layer
+                and a Gradle{" "}
                 <code className="font-mono text-[#c9c9c9]">deployBackend</code>{" "}
                 task while preserving your customized deployment file.
               </p>
@@ -483,7 +487,9 @@ def get_modules() -> list[SupportedModules._Generic]:
                 <p className="mb-2 text-sm font-medium text-[#bdbdbd]">
                   Standard project
                 </p>
-                <CodeBlock>BLITZ_BACKEND_ACTION=deploy bash scripts/backend.sh</CodeBlock>
+                <CodeBlock>
+                  BLITZ_BACKEND_ACTION=deploy bash scripts/backend.sh
+                </CodeBlock>
               </div>
               <div>
                 <p className="mb-2 text-sm font-medium text-[#bdbdbd]">
